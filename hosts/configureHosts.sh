@@ -3,7 +3,7 @@
 path=$( cd "$(dirname "${BASH_SOURCE[0]}")" ; pwd -P )
 
 mv /etc/hosts /etc/hosts.old
-cp hosts-default /etc/hosts
+cp "$path/hosts-default" /etc/hosts
 
 echo "Configuring hosts file"
 echo "# Added by bootstrap script" >> /etc/hosts
